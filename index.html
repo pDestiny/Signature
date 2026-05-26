@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Signature Card</title>
+    <meta
+      name="description"
+      content="사진, 소개, 이메일을 담은 심플한 명함 웹페이지"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="personal business card">
+        <img
+          class="profile"
+          src="images/profile_picture3.jpeg"
+          alt="프로필 사진"
+        />
+
+        <div class="content">
+          <p class="tag">PERSONAL CARD</p>
+          <h1>신 섭재</h1>
+          <p class="bio">
+            LLM 기반 희귀질환 변이 해석 자동화 플랫폼 개발 중
+          </p>
+
+          <div class="section">
+            <p class="section-title">Interests</p>
+            <div class="interest-list" aria-label="interest list">
+              <span class="interest-chip">Systems Biology</span>
+              <span class="interest-chip">Network Science</span>
+              <span class="interest-chip">Clinical Genomics</span>
+              <span class="interest-chip">Accurate Variant Calling</span>
+            </div>
+          </div>
+
+          <div class="section">
+            <p class="section-title">Background</p>
+            <div class="info-card">
+              <p class="info-label">Education</p>
+              <p class="info-text">충남대학교 바이오AI학과 석사 졸업</p>
+            </div>
+            <div class="info-card">
+              <p class="info-label">Experience</p>
+              <p class="info-text">Medysapiens Bioinformatician 연구원 근무</p>
+            </div>
+          </div>
+
+          <a class="email" href="mailto:cnb.monster@gmail.com">cnb.monster@gmail.com</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
